@@ -1,0 +1,22 @@
+The following is a list of graphics cards known to work on Windows/Linux machines.
+
+If Constellation works on your graphics card and it's not on the list you can find out the graphics card details by clicking on `Help` -> `JOGL Version`.
+
+
+|Model|Vendor|Remarks|
+|-----|------|-------|
+| Intel UHD Graphics 620 | Intel | Lenovo T480s |
+| Intel HD Graphics 515 | Intel | HP Spector x2 |
+| ATI Radeon HD 2400 XT | ATI Technologies | |
+| ATI Radeon HD 4550 | ATI Technologies | |
+| NVIDIA NVS 300 | NVIDIA Corporation | |
+| NVIDIA NVS 315 | NVIDIA Corporation | |
+| NVIDIA Quadro 4000 | NVIDIA Corporation | |
+| NVIDIA Quadro 600 | NVIDIA Corporation | |
+| NVIDIA Quadro FX 3800 | NVIDIA Corporation | |
+| NVIDIA Quadro K600 | NVIDIA Corporation | |
+| NVIDIA Quadro K4200 | NVIDIA Corporation | |
+| NVIDIA Quadro NVS 290 | NVIDIA Corporation | |
+| Display Driver | Citrix Systems Inc | Requires confirmation |	 		 	 	 
+
+	 	 	 	 
