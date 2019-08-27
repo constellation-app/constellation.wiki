@@ -1,6 +1,6 @@
 The following is a list of graphics cards known to work on Windows/Linux machines.
 
-If Constellation works on your graphics card and it's not on the list you can find out the graphics card details by clicking on `Help` -> `JOGL Version`.
+If Constellation works on your graphics card and it's not on the list you can find out the graphics card details by clicking on `Help` -> `JOGL Version` and [create an issue](https://github.com/constellation-app/constellation/issues) to have this page updated.
 
 
 |Model|Vendor|Remarks|
