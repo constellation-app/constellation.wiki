@@ -1,1 +1,1 @@
-Welcome to the constellation wiki!
+Constellation is a graph-focused data visualisation and interactive analysis application enabling data access, federation and manipulation capabilities across large and complex data sets.
