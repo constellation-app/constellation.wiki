@@ -9,14 +9,7 @@ Please see the download section in [README.md](https://github.com/constellation-
 Please see the contributing section in [README.md](https://github.com/constellation-app/constellation#contributing-to-constellation)
 
 ## Documentation
-* Constellation 101 Slides _(coming soon)_
-* Overview Video _(coming later)_
-* Quick Start Guide _(coming soon)_
-* User Guide _(coming later)_
-* Built in documentation to Constellation exists
+Please see the documentation section in [README.md](https://github.com/constellation-app/constellation#documentation)
 
 ## Training
-* Basics (Buttonology) _(coming later)_
-* Social Network Analysis _(coming later)_
-* [Developer Guide](https://github.com/constellation-app/constellation-training/blob/master/CONSTELLATION%20Developer%20Guide.pdf)
-* [Example Module Template](https://github.com/constellation-app/constellation-module-example)
+Please see the training section in [README.md](https://github.com/constellation-app/constellation#training)
