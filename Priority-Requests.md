@@ -6,3 +6,5 @@ The following are priority requests that people have asked they would like to se
 1. Users to be able to share and collaborate on Constellation graphs
 1. Support for desktops and virtual machines that don't have a dedicated graphics card
 1. Support to work on mobile devices such as an iPad
+
+Note that the priority request tickets have been tagged which can be seen [here](https://github.com/constellation-app/constellation/labels/priority%20request)
