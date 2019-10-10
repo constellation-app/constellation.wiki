@@ -1,6 +1,6 @@
 The following are priority requests that people have asked they would like to see in Constellation:
 
-1. A generic JDBC Connector
+1. A generic [JDBC Connector](https://github.com/constellation-app/constellation/issues/141)
 1. Support for [MacOS](https://github.com/constellation-app/constellation/issues/21)
 1. More connectors for systems like Solr, HBase, JanusGraph
 1. Users to be able to share and collaborate on Constellation graphs
