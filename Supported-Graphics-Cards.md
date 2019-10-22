@@ -10,6 +10,7 @@ If Constellation works on your machine but your graphics card is not on this lis
 | Intel HD Graphics 515 | Intel | HP Spector x2 |
 | ATI Radeon HD 2400 XT | ATI Technologies | |
 | ATI Radeon HD 4550 | ATI Technologies | |
+| NVIDIA GeForce GTX 1070 | NVIDIA Corporation | |
 | NVIDIA NVS 300 | NVIDIA Corporation | |
 | NVIDIA NVS 315 | NVIDIA Corporation | |
 | NVIDIA Quadro 4000 | NVIDIA Corporation | |
