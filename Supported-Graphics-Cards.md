@@ -6,7 +6,7 @@ If Constellation works on your machine but your graphics card is not on this lis
 |Model|Vendor|Remarks|
 |-----|------|-------|
 | Intel HD Graphics 5000 | Intel | Microsoft Surface Pro 3 |
-| Intel UHD Graphics 620 | Intel | Lenovo T480s, Microsoft Surface Book 2 |
+| Intel UHD Graphics 620 | Intel | Microsoft Surface Book 2, Lenovo T480s |
 | Intel HD Graphics 515 | Intel | HP Spector x2 |
 | ATI Radeon HD 2400 XT | ATI Technologies | |
 | ATI Radeon HD 4550 | ATI Technologies | |
