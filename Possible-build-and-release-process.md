@@ -1,5 +1,5 @@
 (Modified from another Project's release process)
-This document describes the steps that a developer has to do, to release a new public version of Constellation (to create a private release you only need to do the "Build a new package" step).
+This document describes the steps that a developer has to do, to release a new public version of Constellation.
 It distinguishes technically between a minor and a major release change. Minor release changes can be used if no changes are done concerning the interfaces of the client and server part of Constellation. A major release prevents the usage of older clients with another major release number, so problems with that are prevented. Otherwise there are no fixed rules when and why to do minor or major releases.
 
 # Development steps
