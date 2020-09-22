@@ -1,6 +1,8 @@
-# Purpose of this page
+# Purpose
 
 The following are brainstorm ideas that could be made into issues for discussion further on. Some ideas that are already issues may come off from there and back onto this page if there isn't a willingness to investigate them for the foreseeable future.
+
+The main reason issues have not been created for these ideas is to keep the backlog focused.
 
 Note that issues are not in any priority order.
 
@@ -36,3 +38,16 @@ Anti-aliasing has been disabled in the OpenGL renderer since the visual framewor
 
 Providing support for proper anti-aliasing would be desirable. The correct place to do this would be on the intermediate texture that the graph is draw to, which is then later drawn to the screen. When we draw tho this texture, we should enable multi-sampling. This needs further investigation into both its visual and performance ramification.
 
+## Plugin Reporter should act as an undo stack
+
+The plugin reporter could act as an undo stack that allows the user to roll back to any point in the history of a graph (up to some memory -limit size obviously)
+
+## Rethink hit testing encapsulation and design
+
+Hit testing is the one component whose OO design needs a bit of work. Whilst hit testing is only utilised in the "Interactive GL" module by the [HitTester](https://github.com/constellation-app/constellation/blob/master/CoreInteractiveGraph/src/au/gov/asd/tac/constellation/graph/interaction/visual/renderables/HitTester.java) class, the "Core Interactive Graph" module has methods which explicitly share a GL buffer location with this [HitTester](https://github.com/constellation-app/constellation/blob/master/CoreInteractiveGraph/src/au/gov/asd/tac/constellation/graph/interaction/visual/renderables/HitTester.java) class.
+
+Furthermore, the vanilla renderer contains  the option to (and code for) drawing the hit tests buffer, even though it is not used by anything at that level. It is a non-trivial issue to rethink how this could work in a nicer way so that the base GL renderer was blissfully unaware of hit testing.
+
+## [Attribute Types Composed of Collections of Primitives](https://github.com/constellation-app/constellation/issues/355)
+
+## [Multi-Modal Graphs](https://github.com/constellation-app/constellation/issues/354)
