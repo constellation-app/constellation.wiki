@@ -51,3 +51,11 @@ Furthermore, the vanilla renderer contains  the option to (and code for) drawing
 ## [Attribute Types Composed of Collections of Primitives](https://github.com/constellation-app/constellation/issues/355)
 
 ## [Multi-Modal Graphs](https://github.com/constellation-app/constellation/issues/354)
+
+## Update graph views after the visualisation updates
+
+Graph views all update synchronously as part of the graph listening framework. The visualisation updates by a different mechanism so that it can respond more quickly to rapid visual changes.
+
+Occasionally, this means that the visualisation is significantly slower than the views to update. For example, adding a node to a large graph happens on the graph and views first, and then spawns visual changes which take a long while to be reflected as the entire graph has to be redrawn when nodes are added/removed. This means that  for a short (usually a few seconds) the visual in the attribute editor/histogram/status bar are out of sync with the visualisation.
+
+In these cases it might be nice to be able to require the graph listening framework to actually wait on the primary visualisation in use to complete its visual update cycle before passing on its changes to the other views.
