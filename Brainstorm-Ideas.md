@@ -59,3 +59,7 @@ Graph views all update synchronously as part of the graph listening framework. T
 Occasionally, this means that the visualisation is significantly slower than the views to update. For example, adding a node to a large graph happens on the graph and views first, and then spawns visual changes which take a long while to be reflected as the entire graph has to be redrawn when nodes are added/removed. This means that  for a short (usually a few seconds) the visual in the attribute editor/histogram/status bar are out of sync with the visualisation.
 
 In these cases it might be nice to be able to require the graph listening framework to actually wait on the primary visualisation in use to complete its visual update cycle before passing on its changes to the other views.
+
+## [One-to-many element relationships in the Histogram View](https://github.com/constellation-app/constellation/issues/376)
+
+## [A Type should be able to specify 'alias' rules](https://github.com/constellation-app/constellation/issues/377)
