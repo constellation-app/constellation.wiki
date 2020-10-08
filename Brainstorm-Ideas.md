@@ -63,3 +63,11 @@ In these cases it might be nice to be able to require the graph listening framew
 ## [One-to-many element relationships in the Histogram View](https://github.com/constellation-app/constellation/issues/376)
 
 ## [A Type should be able to specify 'alias' rules](https://github.com/constellation-app/constellation/issues/377)
+
+## Don't render graph elements hidden behind other graph elements
+
+Currently the renderer will send all the nodes and transactions to be drawn, even if nodes and transactions are not visible because its behind another. This causes unnecessary load on the graphics card which causes it to crash on low end cards.
+
+Using a simple example to explain what is required, consider 2 transactions crossing, what is required is to draw the transaction that is on top and also draw the transaction behind but not draw the overlap part. Same goes for nodes that are sitting entirely or partially behind another.
+
+The best way to test this is create 1 million nodes and add them to the graph (preventing any arrangement) so all nodes sit on the 0,0,0 coordinate. A basic graphics card should be able to handle this because only 1 node would be drawn.
