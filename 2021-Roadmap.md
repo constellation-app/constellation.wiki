@@ -20,10 +20,10 @@ Reduce the support requirements so that there is overall less bugs and if new is
 
 # Goals
 
-* Get documentation online and **3** YouTube videos uploaded | **Training**
-* Increase code coverage from 16% to **30%** | **Support**
+* Get documentation online and **3** YouTube videos uploaded    | **Training**
+* Increase code coverage from 16% to **30%**                    | **Support**
 * Reduce enhancement tickets by **20**. Presently there is 102. | **New Features**
-* Reduce bug tickets by **30**. Presently there are 41. | **Support**
+* Reduce bug tickets by **30**. Presently there are 41.         | **Support**
 
 # Roadmap
 
