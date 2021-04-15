@@ -20,8 +20,9 @@ Reduce the support requirements so that there is overall less bugs, no buggy rel
 
 # Goals
 
-* Increase code coverage from 16% to **30%** | **Code Coverage**
-* Reduce enhancement tickets by **20**. Presently there is 102. | **Enhancements**
+* Get documentation online and 3 YouTube videos uploaded | **Training**
+* Increase code coverage from 16% to **30%** | **Support**
+* Reduce enhancement tickets by **20**. Presently there is 102. | **New Features**
 * Reduce bug tickets by **30**. Presently there are 41. | **Support**
 
 # Roadmap
@@ -32,8 +33,8 @@ We are looking to follow a 3 month release cycle and the following is the focus 
 
 | Topic                         | Reference  | Link to Goal  |
 | ----------------------------- | ---------- | ------------- |
-| Get help documentation online | #430, #504 | Code Coverage |
-| Fix CI/CD                     | #998       | Code Coverage |
+| Get help documentation online | #430, #504 | Training      |
+| Fix CI/CD                     | #998       | Support       |
 
 ## June - August 2021
 
