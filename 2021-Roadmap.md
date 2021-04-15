@@ -16,11 +16,11 @@ Improve the documentation and training options available to help users maximise 
 
 **Support**
 
-Reduce the support requirements so that there is overall less bugs, no buggy releases and if new issues do occur that it is simple for users to submit feature requests. More automated testing should be the focus to help prevent issues from being detected.
+Reduce the support requirements so that there is overall less bugs and if new issues do occur that it is simple for users to submit bug requests. More automated testing should be the focus to help prevent issues from being detected.
 
 # Goals
 
-* Get documentation online and 3 YouTube videos uploaded | **Training**
+* Get documentation online and **3** YouTube videos uploaded | **Training**
 * Increase code coverage from 16% to **30%** | **Support**
 * Reduce enhancement tickets by **20**. Presently there is 102. | **New Features**
 * Reduce bug tickets by **30**. Presently there are 41. | **Support**
@@ -31,10 +31,13 @@ We are looking to follow a 3 month release cycle and the following is the focus 
 
 ## March - May 2021
 
-| Topic                         | Reference  | Link to Goal  |
-| ----------------------------- | ---------- | ------------- |
-| Get help documentation online | #430, #504 | Training      |
-| Fix CI/CD                     | #998       | Support       |
+| Topic                         | Reference                    | Link to Goal           |
+| ----------------------------- | ---------------------------- | ---------------------- |
+| Get help documentation online | #430, #504                   | Training               |
+| Fix CI/CD                     | #998                         | Support                |
+| JDBC Enhancements             | #987                         | New Features           |
+| QC View Issues                |                              | Support                |
+| Conversion View Enhancements  | #887, #888, #939, #958, #978 | New Features, Support  |
 
 ## June - August 2021
 
