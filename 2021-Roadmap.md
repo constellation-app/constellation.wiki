@@ -37,7 +37,7 @@ We are looking to follow a 3 month release cycle and the following is the focus 
 | Fix CI/CD                     | #998                         | Support                |
 | JDBC Enhancements             | #987                         | New Features           |
 | QC View Issues                |                              | Support                |
-| Conversion View Enhancements  | #887, #888, #939, #958, #978 | New Features, Support  |
+| Conversation View Enhancements  | #887, #888, #939, #958, #978 | New Features, Support  |
 
 ## June - August 2021
 
