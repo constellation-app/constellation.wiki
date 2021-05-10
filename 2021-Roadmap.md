@@ -16,7 +16,7 @@ Improve the documentation and training options available to help users maximise 
 
 **Support**
 
-Reduce the support requirements so that there is overall less bugs and if new issues do occur that it is simple for users to submit bug requests. More automated testing should be the focus to help prevent issues from being detected.
+Reduce the support requirements so that there is overall less bugs and if new issues do occur that it is simple for users to submit bug requests. More automated testing should be the focus to help detect issues prior to release.
 
 # Goals
 
