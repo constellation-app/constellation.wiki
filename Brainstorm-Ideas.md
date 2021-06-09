@@ -18,6 +18,8 @@ Note that issues are not in any priority order.
 
 ## [A Type should be able to specify 'alias' rules](https://github.com/constellation-app/constellation/issues/377)
 
+## [Analytic View to support clustering and content analytics] (https://github.com/constellation-app/constellation/issues/65)
+
 ## Increasing the flexibility of the Animation Framework
 
 Animations hold a graph write lock for their duration and can only make changes to the graph itself on each frame. It would be nice to extend the framework to allow the following:
@@ -71,7 +73,3 @@ Currently the renderer will send all the nodes and transactions to be drawn, eve
 Using a simple example to explain what is required, consider 2 transactions crossing, what is required is to draw the transaction that is on top and also draw the transaction behind but not draw the overlap part. Same goes for nodes that are sitting entirely or partially behind another.
 
 The best way to test this is create 1 million nodes and add them to the graph (preventing any arrangement) so all nodes sit on the 0,0,0 coordinate. A basic graphics card should be able to handle this because only 1 node would be drawn.
-
-## Analytic View to support clustering and content analytics
-
-Constellation's goal is to make it easier to perform complex tasks in a simple and intuitive way. If the analytic view could support clustering and content analytics then this will be a great milestone. Currently, the clustering functionality exists but isn't part of the analytic view..
