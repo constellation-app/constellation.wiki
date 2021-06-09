@@ -20,12 +20,18 @@ Note that issues are not in any priority order.
 
 ## [Analytic View to support clustering and content analytics](https://github.com/constellation-app/constellation/issues/65)
 
+## [Colourize nodes based on a given attribute value](https://github.com/constellation-app/constellation/issues/458)
+
+## [Ability to animate elements via a spatial arrangement based on a supplied formula](https://github.com/constellation-app/constellation/issues/492)
+
+## [Reimplement Banners - Open GL experience needed](https://github.com/constellation-app/constellation/issues/756)
+
 ## Increasing the flexibility of the Animation Framework
 
 Animations hold a graph write lock for their duration and can only make changes to the graph itself on each frame. It would be nice to extend the framework to allow the following:
 
 * Animations that only hold read locks (might sound strange, see the next point)
-* Animations that can make anon-graph visual changes. In particular, direction indicators could be re-implemented in this manner, which would be nice as they could then be moved out of the base level GL renderer.
+* Animations that can make anon-graph visual changes. In particular, direction indicators could be re-implemented in this manner, which would be nice as they could then be moved out of the base level GL renderer. [Direction indicator animation ticket](https://github.com/constellation-app/constellation/issues/716)
 * Animations that con be interacted with. This is tricky and would either require that they keep giving up their lock, or that there is some capacity to share a lock with the event handler.
 
 ## JOGL Alpha Blending of Icons
