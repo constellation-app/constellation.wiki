@@ -18,7 +18,7 @@ Note that issues are not in any priority order.
 
 ## [A Type should be able to specify 'alias' rules](https://github.com/constellation-app/constellation/issues/377)
 
-## [Analytic View to support clustering and content analytics] (https://github.com/constellation-app/constellation/issues/65)
+## [Analytic View to support clustering and content analytics](https://github.com/constellation-app/constellation/issues/65)
 
 ## Increasing the flexibility of the Animation Framework
 
