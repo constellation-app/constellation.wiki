@@ -6,4 +6,6 @@ This page serves as a log to register any known issues with Constellation that e
 ### Decision:
 Very hard for normal use to encounter this issue as multiple resize attempts have to be queued for over 10 seconds to trigger the exception.
 
-## 
+## Pop Up Message when Rest Server Started [#711](https://github.com/constellation-app/constellation/issues/711)
+### Decision:
+This is an edge case and a low priority fix. Given the pop up comes from Netbeans, there is also a chance of needing to fix this in the Netbeans source code.
