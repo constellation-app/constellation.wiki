@@ -26,6 +26,8 @@ Note that issues are not in any priority order.
 
 ## [Reimplement Banners - Open GL experience needed](https://github.com/constellation-app/constellation/issues/756)
 
+## [Add context managers to the graph API](https://github.com/constellation-app/constellation/issues/479)
+
 ## Increasing the flexibility of the Animation Framework
 
 Animations hold a graph write lock for their duration and can only make changes to the graph itself on each frame. It would be nice to extend the framework to allow the following:
