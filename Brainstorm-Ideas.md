@@ -12,7 +12,7 @@ Note that issues are not in any priority order.
 
 ## [Attribute Types Composed of Collections of Primitives](https://github.com/constellation-app/constellation/issues/355)
 
-## [Simpler Attribute Descriptions - integrate prototype with graph framework] (https://github.com/constellation-app/constellation/issues/863)
+## [Simpler Attribute Descriptions - integrate prototype with graph framework](https://github.com/constellation-app/constellation/issues/863)
 
 ## [Multi-Modal Graphs](https://github.com/constellation-app/constellation/issues/354)
 
