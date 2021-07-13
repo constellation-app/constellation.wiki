@@ -16,6 +16,8 @@ Note that issues are not in any priority order.
 
 ## [Multi-Modal Graphs](https://github.com/constellation-app/constellation/issues/354)
 
+## [Get feedback from surveys](https://github.com/constellation-app/constellation/issues/514)
+
 ## [One-to-many element relationships in the Histogram View](https://github.com/constellation-app/constellation/issues/376)
 
 ## [A Type should be able to specify 'alias' rules](https://github.com/constellation-app/constellation/issues/377)
