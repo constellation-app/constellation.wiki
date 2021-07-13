@@ -30,6 +30,8 @@ Note that issues are not in any priority order.
 
 ## [Add context managers to the graph API](https://github.com/constellation-app/constellation/issues/479)
 
+## [Optimise renderer taking advantage of depth of field](https://github.com/constellation-app/constellation/issues/800)
+
 ## Increasing the flexibility of the Animation Framework
 
 Animations hold a graph write lock for their duration and can only make changes to the graph itself on each frame. It would be nice to extend the framework to allow the following:
