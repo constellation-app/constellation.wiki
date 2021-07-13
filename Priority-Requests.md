@@ -1,4 +1,4 @@
-The following are priority requests that people have asked they would like to see in Constellation:
+**The following are priority requests that people have asked they would like to see in Constellation:**
 
 
 
@@ -7,7 +7,11 @@ The following are priority requests that people have asked they would like to se
 
 Note that the priority request tickets have been tagged which can be seen [here](https://github.com/constellation-app/constellation/labels/priority%20request)
 
+
 **Completed Priority items**
+
+
+
 1. Release Constellation v2.0 (using NetBeans 11 & Java 11). Related issues are [#411](https://github.com/constellation-app/constellation/issues/411) and [#430](https://github.com/constellation-app/constellation/issues/430).✅ 
 1. Support for [MacOS](https://github.com/constellation-app/constellation/issues/21). ✅ 
 1. A generic [JDBC Connector](https://github.com/constellation-app/constellation/issues/141).✅ 
