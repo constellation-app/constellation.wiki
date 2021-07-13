@@ -28,6 +28,8 @@ Note that issues are not in any priority order.
 
 ## [Ability to animate elements via a spatial arrangement based on a supplied formula](https://github.com/constellation-app/constellation/issues/492)
 
+## [Add support for dynamic icons](https://github.com/constellation-app/constellation/issues/165)
+
 ## [Reimplement Banners - Open GL experience needed](https://github.com/constellation-app/constellation/issues/756)
 
 ## [Add context managers to the graph API](https://github.com/constellation-app/constellation/issues/479)
