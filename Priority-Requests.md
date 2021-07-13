@@ -12,6 +12,3 @@ Note that the priority request tickets have been tagged which can be seen [here]
 1. Support for [MacOS](https://github.com/constellation-app/constellation/issues/21). ✅ 
 1. A generic [JDBC Connector](https://github.com/constellation-app/constellation/issues/141).✅ 
 1. Provide a [version with sample Data Access plugins](https://github.com/constellation-app/constellation/issues/353) to run live queries across an open source data set. ✅ 
-
-**Removed**
-1. More connectors for systems like Solr, HBase, JanusGraph
