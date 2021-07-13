@@ -5,7 +5,7 @@
 1. Users to be able to share and collaborate on Constellation graphs.
 1. Support to work on mobile devices such as an iPad using the [web compatible companion tool](https://github.com/constellation-app/constellation/issues/379).
 
-Note that the priority request tickets have been tagged which can be seen [here](https://github.com/constellation-app/constellation/labels/priority%20request)
+Note that priority request tickets have been tagged which can be seen [here](https://github.com/constellation-app/constellation/labels/priority%20request)
 
 
 **Completed Priority items**
