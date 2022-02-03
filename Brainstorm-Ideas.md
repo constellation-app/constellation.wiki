@@ -36,6 +36,10 @@ Note that issues are not in any priority order.
 
 ## [Optimise renderer taking advantage of depth of field](https://github.com/constellation-app/constellation/issues/800)
 
+## [Re-Work Composite nodes to handle larger compositions](https://github.com/constellation-app/constellation/issues/867)
+
+## [Support different languages in Constellation](https://github.com/constellation-app/constellation/issues/868)
+
 ## Increasing the flexibility of the Animation Framework
 
 Animations hold a graph write lock for their duration and can only make changes to the graph itself on each frame. It would be nice to extend the framework to allow the following:
