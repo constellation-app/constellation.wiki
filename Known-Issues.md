@@ -2,6 +2,10 @@ This page serves as a log to register any known issues with Constellation that e
 
 ***
 
+## Reduce/Remove lag when a graph has to redraw due to windowing changes [#59](https://github.com/constellation-app/constellation/issues/59)
+### Decision:
+A known issue which has not been fixed from the graphics library we are currently using.
+
 ## Map View Resize [#218](https://github.com/constellation-app/constellation/issues/218)
 ### Decision:
 Very hard for normal use to encounter this issue as multiple resize attempts have to be queued for over 10 seconds to trigger the exception.
