@@ -40,6 +40,8 @@ Note that issues are not in any priority order.
 
 ## [Support different languages in Constellation](https://github.com/constellation-app/constellation/issues/868)
 
+## [Formally define schemas and inheritance](https://github.com/constellation-app/constellation/issues/338)
+
 ## Increasing the flexibility of the Animation Framework
 
 Animations hold a graph write lock for their duration and can only make changes to the graph itself on each frame. It would be nice to extend the framework to allow the following:
