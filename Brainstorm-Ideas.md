@@ -43,6 +43,8 @@ Note that issues are not in any priority order.
 
 ## [Formally define schemas and inheritance](https://github.com/constellation-app/constellation/issues/338)
 
+## [Option to save defaults / load defaults for dialogs requiring input](https://github.com/constellation-app/constellation/issues/1361)
+
 ## Increasing the flexibility of the Animation Framework
 
 Animations hold a graph write lock for their duration and can only make changes to the graph itself on each frame. It would be nice to extend the framework to allow the following:
