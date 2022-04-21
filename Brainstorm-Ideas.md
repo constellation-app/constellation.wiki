@@ -7,6 +7,10 @@ The main reason issues have not been created for these ideas is to keep the back
 Note that issues are not in any priority order.
 
 # Ideas
+## [Get feedback from surveys](https://github.com/constellation-app/constellation/issues/514)
+
+## [Support different languages in Constellation](https://github.com/constellation-app/constellation/issues/868)
+
 ## [Refactor JSON Serialization/De-Serialization](https://github.com/constellation-app/constellation/issues/1202)
 
 ## [Convert undo and redo to plugins](https://github.com/constellation-app/constellation/issues/334)
@@ -17,31 +21,27 @@ Note that issues are not in any priority order.
 
 ## [Multi-Modal Graphs](https://github.com/constellation-app/constellation/issues/354)
 
-## [Get feedback from surveys](https://github.com/constellation-app/constellation/issues/514)
+## [Add context managers to the graph API](https://github.com/constellation-app/constellation/issues/479)
+
+## [Formally define schemas and inheritance](https://github.com/constellation-app/constellation/issues/338)
+
+## [Reimplement Banners - Open GL experience needed](https://github.com/constellation-app/constellation/issues/756)
 
 ## [One-to-many element relationships in the Histogram View](https://github.com/constellation-app/constellation/issues/376)
+
+## [Colourize nodes based on a given attribute value](https://github.com/constellation-app/constellation/issues/458)
+
+## [Re-Work Composite nodes to handle larger compositions](https://github.com/constellation-app/constellation/issues/867)
+
+## [Add support for dynamic icons](https://github.com/constellation-app/constellation/issues/165)
 
 ## [A Type should be able to specify 'alias' rules](https://github.com/constellation-app/constellation/issues/377)
 
 ## [Analytic View to support clustering and content analytics](https://github.com/constellation-app/constellation/issues/65)
 
-## [Colourize nodes based on a given attribute value](https://github.com/constellation-app/constellation/issues/458)
-
 ## [Ability to animate elements via a spatial arrangement based on a supplied formula](https://github.com/constellation-app/constellation/issues/492)
 
-## [Add support for dynamic icons](https://github.com/constellation-app/constellation/issues/165)
-
-## [Reimplement Banners - Open GL experience needed](https://github.com/constellation-app/constellation/issues/756)
-
-## [Add context managers to the graph API](https://github.com/constellation-app/constellation/issues/479)
-
 ## [Optimise renderer taking advantage of depth of field](https://github.com/constellation-app/constellation/issues/800)
-
-## [Re-Work Composite nodes to handle larger compositions](https://github.com/constellation-app/constellation/issues/867)
-
-## [Support different languages in Constellation](https://github.com/constellation-app/constellation/issues/868)
-
-## [Formally define schemas and inheritance](https://github.com/constellation-app/constellation/issues/338)
 
 ## [Option to save defaults / load defaults for dialogs requiring input](https://github.com/constellation-app/constellation/issues/1361)
 
