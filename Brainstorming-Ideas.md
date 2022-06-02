@@ -1,4 +1,4 @@
-# Purpose
+### ## # # Purpose
 
 The following are brainstorming ideas that could be implemented into Constellation to make it even better. 
 Some issues that are more enhancement suggestions and future ideas,  may come off the issue backlog and onto this page if there isn't a willingness to investigate them for the foreseeable future.
