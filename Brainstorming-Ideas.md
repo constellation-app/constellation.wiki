@@ -21,7 +21,7 @@ The main reason issues have not been created for these ideas is to keep the back
 
 ### [Simpler Attribute Descriptions - integrate prototype](https://github.com/constellation-app/constellation/issues/863)
 
-## [Multi-Modal Graphs](https://github.com/constellation-app/constellation/issues/354)
+### [Multi-Modal Graphs](https://github.com/constellation-app/constellation/issues/354)
 
 ### [Add context managers to the graph API](https://github.com/constellation-app/constellation/issues/479)
 
