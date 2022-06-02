@@ -1,8 +1,8 @@
 # Purpose
 
-The following are brainstorming ideas that could be implemented into Constellation to make it even better. When it comes to Constellation, there is no limit of excellent ideas, the sky really is the limit!
+The following are brainstorming ideas that could be implemented into Constellation to make it even better. When it comes to Constellation the sky really is the limit!
 
-Some issues that are more enhancement suggestions and future ideas,  may come off the issue backlog and onto this page if there isn't a willingness to investigate them for the foreseeable future.
+Some issues that are more enhancement suggestions and future ideas,  may come off the project issue backlog and onto this page if there isn't a willingness to investigate them for the foreseeable future.
 
 The main reason issues have not been created for these ideas is to keep the backlog focused and more manageable. Note that issues below are not in any priority order.
 
