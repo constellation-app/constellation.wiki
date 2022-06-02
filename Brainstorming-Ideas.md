@@ -16,7 +16,7 @@ Note that issues below are not in any priority order.
 
 ## [Reimplement Banners - Open GL experience needed](https://github.com/constellation-app/constellation/issues/756)
 
-#Graph improvements
+# Graph improvements
 ## [Convert undo and redo to plugins](https://github.com/constellation-app/constellation/issues/334)
 
 ## [Attribute Types Composed of Collections of Primitives](https://github.com/constellation-app/constellation/issues/355)
@@ -37,16 +37,14 @@ Note that issues below are not in any priority order.
 
 ## [Optimise renderer taking advantage of depth of field](https://github.com/constellation-app/constellation/issues/800)
 
-
-
-#View Suggestions
+# View Suggestions
 ## [One-to-many element relationships in the Histogram View](https://github.com/constellation-app/constellation/issues/376)
 
 ## [Analytic View to support clustering and content analytics](https://github.com/constellation-app/constellation/issues/65)
 
 ## [Option to save defaults / load defaults for dialogs requiring input](https://github.com/constellation-app/constellation/issues/1361)
 
-#Graph Animations
+# Graph Animations
 ## Increasing the flexibility of the Animation Framework
 
 ## [Ability to animate elements via a spatial arrangement based on a supplied formula](https://github.com/constellation-app/constellation/issues/492)
