@@ -36,6 +36,8 @@ The main reason issues have not been created for these ideas is to keep the back
 
 ### [Optimise renderer taking advantage of depth of field](https://github.com/constellation-app/constellation/issues/800)
 
+### [Basic RDF Support](https://github.com/constellation-app/constellation/issues/840)
+
 ## View Suggestions
 ### [One-to-many element relationships in the Histogram View](https://github.com/constellation-app/constellation/issues/376)
 
