@@ -1,18 +1,22 @@
 # Purpose
 
-The following are brainstorm ideas that could be made into issues for discussion further on. Some ideas that are already issues may come off from there and back onto this page if there isn't a willingness to investigate them for the foreseeable future.
+The following are brainstorming ideas that could be implemented into Constellation to make it even better. 
+Some issues that are more enhancement suggestions and future ideas,  may come off the issue backlog and onto this page if there isn't a willingness to investigate them for the foreseeable future.
 
-The main reason issues have not been created for these ideas is to keep the backlog focused.
+The main reason issues have not been created for these ideas is to keep the backlog focused and more manageable.
 
-Note that issues are not in any priority order.
+Note that issues below are not in any priority order.
 
-# Ideas
+# General Ideas
 ## [Get feedback from surveys](https://github.com/constellation-app/constellation/issues/514)
 
 ## [Support different languages in Constellation](https://github.com/constellation-app/constellation/issues/868)
 
 ## [Refactor JSON Serialization/De-Serialization](https://github.com/constellation-app/constellation/issues/1202)
 
+## [Reimplement Banners - Open GL experience needed](https://github.com/constellation-app/constellation/issues/756)
+
+#Graph improvements
 ## [Convert undo and redo to plugins](https://github.com/constellation-app/constellation/issues/334)
 
 ## [Attribute Types Composed of Collections of Primitives](https://github.com/constellation-app/constellation/issues/355)
@@ -25,33 +29,41 @@ Note that issues are not in any priority order.
 
 ## [Formally define schemas and inheritance](https://github.com/constellation-app/constellation/issues/338)
 
-## [Reimplement Banners - Open GL experience needed](https://github.com/constellation-app/constellation/issues/756)
-
-## [One-to-many element relationships in the Histogram View](https://github.com/constellation-app/constellation/issues/376)
-
 ## [Colourize nodes based on a given attribute value](https://github.com/constellation-app/constellation/issues/458)
-
-## [Re-Work Composite nodes to handle larger compositions](https://github.com/constellation-app/constellation/issues/867)
 
 ## [Add support for dynamic icons](https://github.com/constellation-app/constellation/issues/165)
 
-## [A Type should be able to specify 'alias' rules](https://github.com/constellation-app/constellation/issues/377)
-
-## [Analytic View to support clustering and content analytics](https://github.com/constellation-app/constellation/issues/65)
-
-## [Ability to animate elements via a spatial arrangement based on a supplied formula](https://github.com/constellation-app/constellation/issues/492)
+## [Re-Work Composite nodes to handle larger compositions](https://github.com/constellation-app/constellation/issues/867)
 
 ## [Optimise renderer taking advantage of depth of field](https://github.com/constellation-app/constellation/issues/800)
 
+
+
+#View Suggestions
+## [One-to-many element relationships in the Histogram View](https://github.com/constellation-app/constellation/issues/376)
+
+## [Analytic View to support clustering and content analytics](https://github.com/constellation-app/constellation/issues/65)
+
 ## [Option to save defaults / load defaults for dialogs requiring input](https://github.com/constellation-app/constellation/issues/1361)
 
+#Graph Animations
 ## Increasing the flexibility of the Animation Framework
+
+## [Ability to animate elements via a spatial arrangement based on a supplied formula](https://github.com/constellation-app/constellation/issues/492)
+
+## [A Type should be able to specify 'alias' rules](https://github.com/constellation-app/constellation/issues/377)
 
 Animations hold a graph write lock for their duration and can only make changes to the graph itself on each frame. It would be nice to extend the framework to allow the following:
 
 * Animations that only hold read locks (might sound strange, see the next point)
 * Animations that can make anon-graph visual changes. In particular, direction indicators could be re-implemented in this manner, which would be nice as they could then be moved out of the base level GL renderer. [Direction indicator animation ticket](https://github.com/constellation-app/constellation/issues/716)
 * Animations that con be interacted with. This is tricky and would either require that they keep giving up their lock, or that there is some capacity to share a lock with the event handler.
+
+## Faster Animations
+
+Presently animations are slightly slower, particularly on large graphs. This is because animations now hold a graph lock and use the visual manager to update the renderer (making them agnostic to the particular method visualisation), whereas previously the would write to open GL buffers directly.
+
+Nevertheless, this shouldn't be that much slower. In principle it should be possible to analyse the flow of an animation and optimise it for faster performance.
 
 ## JOGL Alpha Blending of Icons
 
@@ -60,12 +72,6 @@ When a foreground icon is displayed on a background icon, even if both colours a
 ## Rewrite Shaders to conform with Label Shader
 
 The re-write of the Label Shader involved a more streamlined approach to the dataflow through the OpenGL pipeline, a greater deal of care taken in determining which parts of the shader work was being done, and a commitment to verbose commenting. The label shader is demonstrably faster at rendering the same content than previous versions, other shaders should be rewritten with the same considerations in mind.
-
-## Faster Animations
-
-Presently animations are slightly slower, particularly on large graphs. This is because animations now hold a graph lock and use the visual manager to update the renderer (making them agnostic to the particular method visualisation), whereas previously the would write to open GL buffers directly.
-
-Nevertheless, this shouldn't be that much slower. In principle it should be possible to analyse the flow of an animation and optimise it for faster performance.
 
 ## Anti-Aliasing the Graph Texture
 
