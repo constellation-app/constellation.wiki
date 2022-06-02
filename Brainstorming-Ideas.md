@@ -30,8 +30,6 @@ The main reason issues have not been created for these ideas is to keep the back
 
 ### [Colourize nodes based on a given attribute value](https://github.com/constellation-app/constellation/issues/458)
 
-### [Multi valued (set) attributes](https://github.com/constellation-app/constellation/issues/224)
-
 ### [Add support for dynamic icons](https://github.com/constellation-app/constellation/issues/165)
 
 ### [Re-Work Composite nodes to handle larger compositions](https://github.com/constellation-app/constellation/issues/867)
@@ -44,6 +42,10 @@ The main reason issues have not been created for these ideas is to keep the back
 ### [Analytic View to support clustering and content analytics](https://github.com/constellation-app/constellation/issues/65)
 
 ### [Option to save defaults / load defaults for dialogs requiring input](https://github.com/constellation-app/constellation/issues/1361)
+
+### [Multi valued (set) attributes](https://github.com/constellation-app/constellation/issues/224)
+
+### [Support edge and link attributes in views](https://github.com/constellation-app/constellation/issues/532)
 
 ## Graph Animations
 ### Increase the flexibility of the Animation Framework
