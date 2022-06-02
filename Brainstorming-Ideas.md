@@ -3,9 +3,7 @@
 The following are brainstorming ideas that could be implemented into Constellation to make it even better. 
 Some issues that are more enhancement suggestions and future ideas,  may come off the issue backlog and onto this page if there isn't a willingness to investigate them for the foreseeable future.
 
-The main reason issues have not been created for these ideas is to keep the backlog focused and more manageable.
-
-Note that issues below are not in any priority order.
+The main reason issues have not been created for these ideas is to keep the backlog focused and more manageable. Note that issues below are not in any priority order.
 
 ## General Ideas
 ### [Get feedback from surveys](https://github.com/constellation-app/constellation/issues/514)
@@ -27,9 +25,11 @@ Note that issues below are not in any priority order.
 
 ### [Add context managers to the graph API](https://github.com/constellation-app/constellation/issues/479)
 
-## [Formally define schemas and inheritance](https://github.com/constellation-app/constellation/issues/338)
+### [Formally define schemas and inheritance](https://github.com/constellation-app/constellation/issues/338)
 
-## [Colourize nodes based on a given attribute value](https://github.com/constellation-app/constellation/issues/458)
+### [Colourize nodes based on a given attribute value](https://github.com/constellation-app/constellation/issues/458)
+
+### [Multi valued (set) attributes](https://github.com/constellation-app/constellation/issues/224)
 
 ## [Add support for dynamic icons](https://github.com/constellation-app/constellation/issues/165)
 
