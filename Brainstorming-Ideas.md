@@ -31,21 +31,21 @@ The main reason issues have not been created for these ideas is to keep the back
 
 ### [Multi valued (set) attributes](https://github.com/constellation-app/constellation/issues/224)
 
-## [Add support for dynamic icons](https://github.com/constellation-app/constellation/issues/165)
+### [Add support for dynamic icons](https://github.com/constellation-app/constellation/issues/165)
 
 ### [Re-Work Composite nodes to handle larger compositions](https://github.com/constellation-app/constellation/issues/867)
 
 ### [Optimise renderer taking advantage of depth of field](https://github.com/constellation-app/constellation/issues/800)
 
 ## View Suggestions
-## [One-to-many element relationships in the Histogram View](https://github.com/constellation-app/constellation/issues/376)
+###[One-to-many element relationships in the Histogram View](https://github.com/constellation-app/constellation/issues/376)
 
 ### [Analytic View to support clustering and content analytics](https://github.com/constellation-app/constellation/issues/65)
 
 ### [Option to save defaults / load defaults for dialogs requiring input](https://github.com/constellation-app/constellation/issues/1361)
 
 ## Graph Animations
-### Increasing the flexibility of the Animation Framework
+### Increase the flexibility of the Animation Framework
 
 ### [Ability to animate elements via a spatial arrangement based on a supplied formula](https://github.com/constellation-app/constellation/issues/492)
 
