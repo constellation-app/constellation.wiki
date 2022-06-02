@@ -1,4 +1,4 @@
-### ## # # Purpose
+# Purpose
 
 The following are brainstorming ideas that could be implemented into Constellation to make it even better. 
 Some issues that are more enhancement suggestions and future ideas,  may come off the issue backlog and onto this page if there isn't a willingness to investigate them for the foreseeable future.
@@ -7,8 +7,8 @@ The main reason issues have not been created for these ideas is to keep the back
 
 Note that issues below are not in any priority order.
 
-# General Ideas
-## [Get feedback from surveys](https://github.com/constellation-app/constellation/issues/514)
+## General Ideas
+### [Get feedback from surveys](https://github.com/constellation-app/constellation/issues/514)
 
 ## [Support different languages in Constellation](https://github.com/constellation-app/constellation/issues/868)
 
