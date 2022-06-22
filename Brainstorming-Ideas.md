@@ -30,7 +30,7 @@ The main reason issues have not been created for these ideas is to keep the back
 
 ### [Colourize nodes based on a given attribute value](https://github.com/constellation-app/constellation/issues/458)
 
-### [Add ability for 'solid' images as a graph option #1464](https://github.com/constellation-app/constellation/issues/1464)
+### [Add ability for 'solid' images as a graph option](https://github.com/constellation-app/constellation/issues/1464)
 
 ### [Add support for dynamic icons](https://github.com/constellation-app/constellation/issues/165)
 
