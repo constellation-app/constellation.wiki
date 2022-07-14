@@ -6,8 +6,12 @@ Some issues that are more enhancement suggestions and future ideas,  may come of
 
 The main reason issues have not been created for these ideas is to keep the backlog focused and more manageable. Note that issues below are not in any priority order.
 
+
 ## General Ideas
+
 ### [Get feedback from surveys](https://github.com/constellation-app/constellation/issues/514)
+
+### [New starter pack](https://github.com/constellation-app/constellation/issues/35)
 
 ### [Support different languages in Constellation](https://github.com/constellation-app/constellation/issues/868)
 
@@ -15,7 +19,9 @@ The main reason issues have not been created for these ideas is to keep the back
 
 ### [Reimplement Banners - Open GL experience needed](https://github.com/constellation-app/constellation/issues/756)
 
+
 ## Graph improvements
+
 ### [Convert undo and redo to plugins](https://github.com/constellation-app/constellation/issues/334)
 
 ### [Attribute Types Composed of Collections of Primitives](https://github.com/constellation-app/constellation/issues/355)
@@ -40,7 +46,9 @@ The main reason issues have not been created for these ideas is to keep the back
 
 ### [Basic RDF Support](https://github.com/constellation-app/constellation/issues/840)
 
+
 ## View Suggestions
+
 ### [One-to-many element relationships in the Histogram View](https://github.com/constellation-app/constellation/issues/376)
 
 ### [Analytic View to support clustering and content analytics](https://github.com/constellation-app/constellation/issues/65)
@@ -51,7 +59,9 @@ The main reason issues have not been created for these ideas is to keep the back
 
 ### [Support edge and link attributes in views](https://github.com/constellation-app/constellation/issues/532)
 
+
 ## Graph Animations
+
 ### Increase the flexibility of the Animation Framework
 
 ### [Ability to animate elements via a spatial arrangement based on a supplied formula](https://github.com/constellation-app/constellation/issues/492)
