@@ -66,11 +66,11 @@ The main reason issues have not been created for these ideas is to keep the back
 
 ### [Migrate renderer to LWJGL](https://github.com/constellation-app/constellation/issues/404)
 
-### Increase the flexibility of the Animation Framework
-
 ### [Ability to animate elements via a spatial arrangement based on a supplied formula](https://github.com/constellation-app/constellation/issues/492)
 
 ### [A Type should be able to specify 'alias' rules](https://github.com/constellation-app/constellation/issues/377)
+
+### Increase the flexibility of the Animation Framework
 
 Animations hold a graph write lock for their duration and can only make changes to the graph itself on each frame. It would be nice to extend the framework to allow the following:
 
