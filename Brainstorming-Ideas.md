@@ -19,6 +19,8 @@ The main reason issues have not been created for these ideas is to keep the back
 
 ### [Reimplement Banners - Open GL experience needed](https://github.com/constellation-app/constellation/issues/756)
 
+### [Configure an Update Site](https://github.com/constellation-app/constellation/issues/516)
+
 
 ## Graph improvements
 
@@ -61,6 +63,8 @@ The main reason issues have not been created for these ideas is to keep the back
 
 
 ## Graph Animations
+
+### [Migrate renderer to LWJGL](https://github.com/constellation-app/constellation/issues/404)
 
 ### Increase the flexibility of the Animation Framework
 
