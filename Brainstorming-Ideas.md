@@ -21,6 +21,10 @@ The main reason issues have not been created for these ideas is to keep the back
 
 ### [Configure an Update Site](https://github.com/constellation-app/constellation/issues/516)
 
+### [Implement Material Design](https://github.com/constellation-app/constellation/issues/569)
+
+### [Investigate JUnit5 over TestNG](https://github.com/constellation-app/constellation/issues/1203)
+
 
 ## Graph improvements
 
