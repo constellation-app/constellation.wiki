@@ -25,6 +25,8 @@ The main reason issues have not been created for these ideas is to keep the back
 
 ### [Investigate JUnit5 over TestNG](https://github.com/constellation-app/constellation/issues/1203)
 
+### [Hover elements gives summary of attributes](https://github.com/constellation-app/constellation/issues/1693)
+
 
 ## Graph improvements
 
