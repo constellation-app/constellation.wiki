@@ -27,6 +27,7 @@ The main reason issues have not been created for these ideas is to keep the back
 
 ### [Hover elements gives summary of attributes](https://github.com/constellation-app/constellation/issues/1693)
 
+### [DGraph Connector](https://github.com/constellation-app/constellation/issues/1422)
 
 ## Graph improvements
 
