@@ -55,6 +55,7 @@ The main reason issues have not been created for these ideas is to keep the back
 
 ### [Basic RDF Support](https://github.com/constellation-app/constellation/issues/840)
 
+### [Consolidate Caches](https://github.com/constellation-app/constellation/issues/1036)
 
 ## View Suggestions
 
