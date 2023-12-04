@@ -29,6 +29,8 @@ The main reason issues have not been created for these ideas is to keep the back
 
 ### [DGraph Connector](https://github.com/constellation-app/constellation/issues/1422)
 
+### [Add Preset Values for Max Expansions in Experimental Uncollide Plugin](https://github.com/constellation-app/constellation/issues/1010)
+
 ## Graph improvements
 
 ### [Convert undo and redo to plugins](https://github.com/constellation-app/constellation/issues/334)
